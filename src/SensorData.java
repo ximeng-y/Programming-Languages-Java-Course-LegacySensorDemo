@@ -15,7 +15,7 @@ public class SensorData {
 
     /** 更新当前温度读数。 */
     public void updateReading(double reading) {
-        if (!(reading >= 0 && reading < upperLimit)) {
+        if (!(reading >= 0 && reading <= upperLimit)) {
             throw new IllegalArgumentException("读数必须在0到量程上限之间");
         }
         this.reading = reading;

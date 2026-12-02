@@ -1,0 +1,33 @@
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  ├─ ManagerTest ✔
+│  │  ├─ 正常读数委托给传感器 ✔
+│  │  ├─ 负读数委托后抛出异常且原读数不变 ✔
+│  │  ├─ 显示 TS-01 的传感器状态 ✔
+│  │  ├─ 两支传感器按操作顺序输出三行状态 ✔
+│  │  └─ 上边界读数委托给传感器 ✔
+│  └─ SensorDataTest ✔
+│     ├─ 下边界 0.0 可以更新 ✔
+│     ├─ 超过上限的读数抛出异常且原读数不变 ✔
+│     ├─ 量程上限为 0 时构造抛出异常 ✔
+│     ├─ 上边界 150.0 可以更新 ✔
+│     ├─ 负读数抛出异常且原读数不变 ✔
+│     ├─ 正常读数 85.0 可以更新 ✔
+│     └─ 构造后保存编号、量程上限并初始化读数为 0 ✔
+└─ JUnit Vintage ✔
+
+Test run finished after 138 ms
+[         5 containers found      ]
+[         0 containers skipped    ]
+[         5 containers started    ]
+[         0 containers aborted    ]
+[         5 containers successful ]
+[         0 containers failed     ]
+[        12 tests found           ]
+[         0 tests skipped         ]
+[        12 tests started         ]
+[         0 tests aborted         ]
+[        12 tests successful      ]
+[         0 tests failed          ]
+
