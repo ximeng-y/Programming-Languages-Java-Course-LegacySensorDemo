@@ -1,0 +1,52 @@
+╷
+├─ JUnit Platform Suite ✔
+├─ JUnit Jupiter ✔
+│  ├─ ManagerTest ✔
+│  │  ├─ 正常读数委托给传感器 ✔
+│  │  ├─ 负读数委托后抛出异常且原读数不变 ✔
+│  │  ├─ 显示 TS-01 的传感器状态 ✔
+│  │  ├─ 两支传感器按操作顺序输出三行状态 ✔
+│  │  └─ 上边界读数委托给传感器 ✘ 读数必须在0到量程上限之间
+│  └─ SensorDataTest ✔
+│     ├─ 下边界 0.0 可以更新 ✔
+│     ├─ 超过上限的读数抛出异常且原读数不变 ✔
+│     ├─ 量程上限为 0 时构造抛出异常 ✔
+│     ├─ 上边界 150.0 可以更新 ✘ 读数必须在0到量程上限之间
+│     ├─ 负读数抛出异常且原读数不变 ✔
+│     ├─ 正常读数 85.0 可以更新 ✔
+│     └─ 构造后保存编号、量程上限并初始化读数为 0 ✔
+└─ JUnit Vintage ✔
+
+Failures (2):
+  JUnit Jupiter:ManagerTest:上边界读数委托给传感器
+    MethodSource [className = 'ManagerTest', methodName = 'updateReadingDelegatesUpperBoundary', methodParameterTypes = '']
+    => java.lang.IllegalArgumentException: 读数必须在0到量程上限之间
+       SensorData.updateReading(SensorData.java:19)
+       Manager.updateReading(Manager.java:5)
+       ManagerTest.updateReadingDelegatesUpperBoundary(ManagerTest.java:32)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+  JUnit Jupiter:SensorDataTest:上边界 150.0 可以更新
+    MethodSource [className = 'SensorDataTest', methodName = 'updateReadingAcceptsUpperBoundary', methodParameterTypes = '']
+    => java.lang.IllegalArgumentException: 读数必须在0到量程上限之间
+       SensorData.updateReading(SensorData.java:19)
+       SensorDataTest.updateReadingAcceptsUpperBoundary(SensorDataTest.java:48)
+       java.base/java.lang.reflect.Method.invoke(Method.java:580)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+       java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+Test run finished after 143 ms
+[         5 containers found      ]
+[         0 containers skipped    ]
+[         5 containers started    ]
+[         0 containers aborted    ]
+[         5 containers successful ]
+[         0 containers failed     ]
+[        12 tests found           ]
+[         0 tests skipped         ]
+[        12 tests started         ]
+[         0 tests aborted         ]
+[        10 tests successful      ]
+[         2 tests failed          ]
+
