@@ -1,0 +1,7 @@
+*.class
+*.docx
+*.pdf
+*.png
+*.jar
+.XMTEMP/
+lib/
